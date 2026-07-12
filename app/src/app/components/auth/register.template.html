@@ -1,0 +1,9 @@
+<div fxLayout="column wrap" class="form-container" fxLayoutAlign="start stretch" [fxShow]="true">
+  <form>
+    <div fxLayout="column wrap" fxLayoutAlign="start stretch" [fxShow]="true">
+      <div>
+        <h2 class="form-title">Register</h2>
+      </div><bh-email_field class="form-group" [placeholder]="page.locales.keys.EMAIL" [required]="true"></bh-email_field><bh-password_field [required]="true" placeholder="{{page.locales.keys.PASSWORD}}"></bh-password_field><bh-password_field [required]="true" placeholder="{{page.locales.keys.CONFIRM_PASSWORD}}"></bh-password_field><button mat-button class="btn-submit" (click)="setFormControl()" type="submit">Register</button>
+    </div>
+  </form>
+</div>

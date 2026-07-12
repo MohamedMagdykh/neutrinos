@@ -1,0 +1,76 @@
+[
+    {
+        "id": "sd_RZk84vUJ1QJU8oxN",
+        "type": "tab",
+        "createdDate": "2026-06-24T12:54:03.719Z",
+        "label": "landingPage",
+        "disabled": false,
+        "info": "",
+        "functionSeq": 0,
+        "generateNext": true,
+        "serviceName": "landingPageComponent"
+    },
+    {
+        "id": "sd_6b7EJ3cQCWpWrjHi",
+        "type": "OnInit",
+        "z": "sd_RZk84vUJ1QJU8oxN",
+        "viewType": "common",
+        "nodeType": "start",
+        "name": "",
+        "functionName": "sd_6b7EJ3cQCWpWrjHi",
+        "category": "Lifecycle Events",
+        "x": 30,
+        "y": 30,
+        "wires": [
+            [
+                "sd_T5O0dXYijs5Ys7Qw"
+            ]
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": true,
+        "serviceName": "landingPageComponent"
+    },
+    {
+        "id": "sd_T5O0dXYijs5Ys7Qw",
+        "type": "PageVariables",
+        "z": "sd_RZk84vUJ1QJU8oxN",
+        "viewType": "pages",
+        "nodeType": "flow",
+        "name": "",
+        "inputs": 1,
+        "outputs": 1,
+        "operation": "set",
+        "globalVariables": [],
+        "functionName": "sd_T5O0dXYijs5Ys7Qw",
+        "category": "Function",
+        "x": 180,
+        "y": 30,
+        "wires": [
+            []
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": false,
+        "serviceName": "landingPageComponent",
+        "generated": true
+    },
+    {
+        "id": "sd_4VWPitXgINFc1JL1",
+        "type": "PageStart",
+        "z": "sd_RZk84vUJ1QJU8oxN",
+        "viewType": "pages",
+        "nodeType": "start",
+        "name": "",
+        "outputs": 1,
+        "flow_type": "sync",
+        "functionName": "sd_4VWPitXgINFc1JL1",
+        "category": "General",
+        "x": 60,
+        "y": 120,
+        "wires": [
+            []
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": true,
+        "serviceName": "landingPageComponent"
+    }
+]

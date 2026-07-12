@@ -1,0 +1,60 @@
+[
+    {
+        "id": "sd_NTUGvsnI0dmjFVKh",
+        "type": "tab",
+        "createdDate": "2026-06-24T13:36:08.677Z",
+        "label": "login",
+        "disabled": false,
+        "info": "",
+        "functionSeq": 0,
+        "generateNext": true,
+        "serviceName": "loginComponent"
+    },
+    {
+        "id": "sd_dStWXOKCWwi2wbg3",
+        "type": "OnInit",
+        "z": "sd_NTUGvsnI0dmjFVKh",
+        "viewType": "common",
+        "nodeType": "start",
+        "name": "",
+        "inputVariables": [],
+        "localVariables": [],
+        "outputVariables": [],
+        "pageVariables": [],
+        "functionName": "sd_dStWXOKCWwi2wbg3",
+        "category": "Lifecycle Events",
+        "x": 30,
+        "y": 30,
+        "wires": [
+            [
+                "sd_0oDZdjxHzBh3dxOa"
+            ]
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": true,
+        "serviceName": "loginComponent"
+    },
+    {
+        "id": "sd_0oDZdjxHzBh3dxOa",
+        "type": "PageVariables",
+        "z": "sd_NTUGvsnI0dmjFVKh",
+        "viewType": "pages",
+        "nodeType": "flow",
+        "name": "",
+        "inputs": 1,
+        "outputs": 1,
+        "operation": "set",
+        "globalVariables": [],
+        "functionName": "sd_0oDZdjxHzBh3dxOa",
+        "category": "Function",
+        "x": 180,
+        "y": 30,
+        "wires": [
+            []
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": false,
+        "serviceName": "loginComponent",
+        "generated": true
+    }
+]

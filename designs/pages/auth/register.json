@@ -1,0 +1,213 @@
+[
+    {
+        "id": "sd_vWdygmq3TqOYxuhf",
+        "type": "tab",
+        "createdDate": "2026-06-25T07:18:15.902Z",
+        "label": "register",
+        "disabled": false,
+        "info": "",
+        "functionSeq": 0,
+        "generateNext": true,
+        "serviceName": "registerComponent"
+    },
+    {
+        "id": "sd_wzVm4bDRVh279D0Z",
+        "type": "OnInit",
+        "z": "sd_vWdygmq3TqOYxuhf",
+        "viewType": "common",
+        "nodeType": "start",
+        "name": "",
+        "inputVariables": [],
+        "localVariables": [],
+        "outputVariables": [],
+        "pageVariables": [],
+        "functionName": "sd_wzVm4bDRVh279D0Z",
+        "category": "Lifecycle Events",
+        "x": 25,
+        "y": 40,
+        "wires": [
+            [
+                "sd_9NDb13l0mMD7GWnn"
+            ]
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": true,
+        "serviceName": "registerComponent"
+    },
+    {
+        "id": "sd_acKx6RJE5TdWKEY3",
+        "type": "PageVariables",
+        "z": "sd_vWdygmq3TqOYxuhf",
+        "viewType": "pages",
+        "nodeType": "flow",
+        "name": "",
+        "inputs": 1,
+        "outputs": 1,
+        "operation": "set",
+        "globalVariables": [],
+        "functionName": "sd_acKx6RJE5TdWKEY3",
+        "category": "Function",
+        "x": 225,
+        "y": 40,
+        "wires": [
+            []
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": false,
+        "serviceName": "registerComponent",
+        "generated": true
+    },
+    {
+        "id": "sd_u5X0SIYTwtuKpM21",
+        "type": "PageStart",
+        "z": "sd_vWdygmq3TqOYxuhf",
+        "viewType": "pages",
+        "nodeType": "start",
+        "name": "init-register-form",
+        "outputs": 1,
+        "inputVariables": [],
+        "localVariables": [],
+        "flow_type": "sync",
+        "functionName": "initRegisterForm",
+        "category": "General",
+        "x": 85,
+        "y": 220,
+        "wires": [
+            [
+                "sd_ijQwtbOcJyXve4j9"
+            ]
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": true,
+        "serviceName": "registerComponent"
+    },
+    {
+        "id": "sd_ijQwtbOcJyXve4j9",
+        "type": "Script",
+        "z": "sd_vWdygmq3TqOYxuhf",
+        "viewType": "common",
+        "nodeType": "flow",
+        "name": "",
+        "script": "page.addRegisterDetails = page.formbuilder.group({\n    userId: [\n        \"\",\n        [Validators.required]\n    ],\n    mail: [\n        \"\",\n        [Validators.required]\n    ],\n    password: [\n        \"\",\n        [Validators.required]\n    ],\n});",
+        "functionName": "sd_ijQwtbOcJyXve4j9",
+        "category": "Function",
+        "x": 260,
+        "y": 220,
+        "wires": [
+            []
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": false,
+        "serviceName": "registerComponent",
+        "generated": true
+    },
+    {
+        "id": "sd_9NDb13l0mMD7GWnn",
+        "type": "UseDependency",
+        "z": "sd_vWdygmq3TqOYxuhf",
+        "viewType": "client-pages",
+        "nodeType": "flow",
+        "name": "",
+        "inputs": 1,
+        "outputs": 1,
+        "property": "",
+        "propertyType": "bh",
+        "propertyGv": "bh.",
+        "alias": "",
+        "modules": [
+            {
+                "textIp": "FormControl",
+                "typedIpValue": {
+                    "type": "this.page",
+                    "value": ""
+                },
+                "injectable": false
+            },
+            {
+                "textIp": "Validators",
+                "typedIpValue": {
+                    "type": "this.page",
+                    "value": ""
+                },
+                "injectable": false
+            }
+        ],
+        "import_all": false,
+        "library": "@angular/forms",
+        "serviceDesignerType": "pages",
+        "functionName": "sd_9NDb13l0mMD7GWnn",
+        "category": "Function",
+        "x": 120,
+        "y": 40,
+        "wires": [
+            [
+                "sd_acKx6RJE5TdWKEY3"
+            ]
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": false,
+        "serviceName": "registerComponent",
+        "generated": true
+    },
+    {
+        "id": "sd_4gSXpmDsdDTngcuW",
+        "type": "PageStart",
+        "z": "sd_vWdygmq3TqOYxuhf",
+        "viewType": "pages",
+        "nodeType": "start",
+        "name": "setFormControl",
+        "outputs": 1,
+        "inputVariables": [
+            {
+                "key": "control",
+                "defaultValue": {
+                    "type": "any",
+                    "value": ""
+                },
+                "output": false
+            },
+            {
+                "key": "controlName",
+                "defaultValue": {
+                    "type": "any",
+                    "value": ""
+                },
+                "output": false
+            }
+        ],
+        "localVariables": [],
+        "flow_type": "sync",
+        "functionName": "setFormControl",
+        "category": "General",
+        "x": 100,
+        "y": 340,
+        "wires": [
+            [
+                "sd_vxIcYaEApNrVxnJk"
+            ]
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": true,
+        "serviceName": "registerComponent"
+    },
+    {
+        "id": "sd_vxIcYaEApNrVxnJk",
+        "type": "Script",
+        "z": "sd_vWdygmq3TqOYxuhf",
+        "viewType": "common",
+        "nodeType": "flow",
+        "name": "",
+        "script": "console.log(page)\n",
+        "functionName": "sd_vxIcYaEApNrVxnJk",
+        "category": "Function",
+        "x": 345,
+        "y": 340,
+        "wires": [
+            []
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": false,
+        "serviceName": "registerComponent",
+        "generated": true
+    }
+]

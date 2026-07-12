@@ -1,0 +1,27 @@
+{
+    "routes": [
+        {
+            "path": "home",
+            "component": "landingPageComponent"
+        },
+        {
+            "path": "login",
+            "component": "loginComponent"
+        },
+        {
+            "path": "register",
+            "component": "registerComponent"
+        },
+        {
+            "path": "''",
+            "redirectTo": "login",
+            "pathMatch": "full",
+            "default": true
+        },
+        {
+            "path": "**",
+            "component": "",
+            "redirectTo": "login"
+        }
+    ]
+}

@@ -1,0 +1,167 @@
+[
+    {
+        "id": "sd_ihdZKWAcFFAONPIF",
+        "type": "tab",
+        "createdDate": "2026-06-25T08:09:08.192Z",
+        "label": "email_field",
+        "disabled": false,
+        "info": "",
+        "functionSeq": 0,
+        "generateNext": true,
+        "serviceName": "email_fieldComponent"
+    },
+    {
+        "id": "sd_y5zP13Qpbnot5RAK",
+        "type": "OnInit",
+        "z": "sd_ihdZKWAcFFAONPIF",
+        "viewType": "common",
+        "nodeType": "start",
+        "name": "",
+        "inputVariables": [
+            {
+                "key": "placeholder",
+                "defaultValue": {
+                    "type": "any",
+                    "value": ""
+                }
+            },
+            {
+                "key": "readOnly",
+                "defaultValue": {
+                    "type": "any",
+                    "value": "false"
+                }
+            },
+            {
+                "key": "required",
+                "defaultValue": {
+                    "type": "any",
+                    "value": "false"
+                }
+            },
+            {
+                "key": "value",
+                "defaultValue": {
+                    "type": "any",
+                    "value": ""
+                }
+            }
+        ],
+        "localVariables": [],
+        "outputVariables": [
+            {
+                "key": "outputControl",
+                "defaultValue": {
+                    "type": "any",
+                    "value": null
+                }
+            }
+        ],
+        "pageVariables": [],
+        "functionName": "sd_y5zP13Qpbnot5RAK",
+        "category": "Lifecycle Events",
+        "x": 65,
+        "y": 40,
+        "wires": [
+            [
+                "sd_0wFUjukejsityuoS"
+            ]
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": true,
+        "serviceName": "email_fieldComponent"
+    },
+    {
+        "id": "sd_JisfPeMkz3wrsrNZ",
+        "type": "PageVariables",
+        "z": "sd_ihdZKWAcFFAONPIF",
+        "viewType": "pages",
+        "nodeType": "flow",
+        "name": "",
+        "inputs": 1,
+        "outputs": 1,
+        "operation": "set",
+        "globalVariables": [],
+        "functionName": "sd_JisfPeMkz3wrsrNZ",
+        "category": "Function",
+        "x": 345,
+        "y": 40,
+        "wires": [
+            [
+                "sd_foG00bKyO6StU1AA"
+            ]
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": false,
+        "serviceName": "email_fieldComponent",
+        "generated": true
+    },
+    {
+        "id": "sd_foG00bKyO6StU1AA",
+        "type": "Script",
+        "z": "sd_ihdZKWAcFFAONPIF",
+        "viewType": "common",
+        "nodeType": "flow",
+        "name": "",
+        "script": "const emitValue = (control: FormControl) => {\n  bh.pageOutput.outputControl.emit(control);\n  return null\n}\npage.email = new FormControl(this.value, [Validators.email, Validators.pattern('^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\\\.[a-zA-Z]{2,4}$'), emitValue]);\npage.locales.keys.EMAIL",
+        "functionName": "sd_foG00bKyO6StU1AA",
+        "category": "Function",
+        "x": 505,
+        "y": 40,
+        "wires": [
+            []
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": false,
+        "serviceName": "email_fieldComponent",
+        "generated": true
+    },
+    {
+        "id": "sd_0wFUjukejsityuoS",
+        "type": "UseDependency",
+        "z": "sd_ihdZKWAcFFAONPIF",
+        "viewType": "client-pages",
+        "nodeType": "flow",
+        "name": "",
+        "inputs": 1,
+        "outputs": 1,
+        "property": "",
+        "propertyType": "bh",
+        "propertyGv": "bh.",
+        "alias": "",
+        "modules": [
+            {
+                "textIp": "FormControl",
+                "typedIpValue": {
+                    "type": "this.page",
+                    "value": ""
+                },
+                "injectable": false
+            },
+            {
+                "textIp": "Validators",
+                "typedIpValue": {
+                    "type": "this.page",
+                    "value": ""
+                },
+                "injectable": false
+            }
+        ],
+        "import_all": false,
+        "library": "@angular/forms",
+        "serviceDesignerType": "pages",
+        "functionName": "sd_0wFUjukejsityuoS",
+        "category": "Function",
+        "x": 205,
+        "y": 40,
+        "wires": [
+            [
+                "sd_JisfPeMkz3wrsrNZ"
+            ]
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": false,
+        "serviceName": "email_fieldComponent",
+        "generated": true
+    }
+]

@@ -1,0 +1,10 @@
+{
+    "classes": [
+        "form-container",
+        "form-title",
+        "form-group",
+        "btn-submit",
+        "footer-text",
+        "text_button"
+    ]
+}

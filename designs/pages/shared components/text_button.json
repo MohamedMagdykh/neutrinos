@@ -1,0 +1,56 @@
+[
+    {
+        "id": "sd_mHJmEpUJhmIm4BMx",
+        "type": "tab",
+        "createdDate": "2026-06-25T07:05:49.817Z",
+        "label": "text_button",
+        "disabled": false,
+        "info": "",
+        "functionSeq": 0,
+        "generateNext": true,
+        "serviceName": "text_buttonComponent"
+    },
+    {
+        "id": "sd_wvcYfU7vSQxzyXqV",
+        "type": "OnInit",
+        "z": "sd_mHJmEpUJhmIm4BMx",
+        "viewType": "common",
+        "nodeType": "start",
+        "name": "",
+        "functionName": "sd_wvcYfU7vSQxzyXqV",
+        "category": "Lifecycle Events",
+        "x": 30,
+        "y": 30,
+        "wires": [
+            [
+                "sd_uYtfbOMcRpsyTFra"
+            ]
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": true,
+        "serviceName": "text_buttonComponent"
+    },
+    {
+        "id": "sd_uYtfbOMcRpsyTFra",
+        "type": "PageVariables",
+        "z": "sd_mHJmEpUJhmIm4BMx",
+        "viewType": "pages",
+        "nodeType": "flow",
+        "name": "",
+        "inputs": 1,
+        "outputs": 1,
+        "operation": "set",
+        "globalVariables": [],
+        "functionName": "sd_uYtfbOMcRpsyTFra",
+        "category": "Function",
+        "x": 180,
+        "y": 30,
+        "wires": [
+            []
+        ],
+        "__n_excludedFromValidation__": {},
+        "generateNext": false,
+        "serviceName": "text_buttonComponent",
+        "generated": true
+    }
+]

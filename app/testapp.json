@@ -1,0 +1,13 @@
+{
+    "displayName": "testApp",
+    "appName": "testapp",
+    "description": "testAppforLearning",
+    "lastModified": "2026-06-24T12:53:34.488Z",
+    "imgSourcePath": "",
+    "version": "1.0.0",
+    "appType": "uiOnly",
+    "templateName": "blank",
+    "createDate": "2026-06-24T12:53:34.242Z",
+    "analyticsId": "ff3da829-155b-5340-e3b7-e056514a5db2",
+    "createdStudioVersion": "9.2.1"
+}

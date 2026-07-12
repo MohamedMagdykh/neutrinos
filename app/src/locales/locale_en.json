@@ -1,0 +1,10 @@
+{
+    "localeId": "en",
+    "localeName": "English",
+    "isDefaultLanguage": true,
+    "properties": {
+        "EMAIL": "Email",
+        "PASSWORD": "Password",
+        "CONFIRM_PASSWORD": "Confirm Password"
+    }
+}

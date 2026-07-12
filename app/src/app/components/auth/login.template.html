@@ -1,0 +1,29 @@
+<div fxLayout="column wrap" class="form-container" fxLayoutAlign="start stretch" [fxShow]="true">
+  <div>
+    <h2 class="form-title">Login</h2>
+  </div>
+  <form>
+    <div fxLayout="column wrap" class="form-group" fxLayoutAlign="start stretch" [fxShow]="true">
+      <div>
+        <label for="email">Email</label>
+      </div>
+      <mat-form-field [appearance]="&apos;legacy&apos;" [floatLabel]="&apos;auto&apos;" [hideRequiredMarker]="false">
+        <input matInput type="email" placeholder="Enter your email" [required]="false" id="email">
+
+      </mat-form-field>
+    </div>
+    <div fxLayout="column wrap" fxLayoutAlign="start stretch" [fxShow]="true">
+      <div>
+        <label for="password">Password</label>
+      </div>
+      <mat-form-field [appearance]="&apos;legacy&apos;" [floatLabel]="&apos;auto&apos;" [hideRequiredMarker]="false">
+        <input matInput type="password" placeholder="Password" [required]="false" id="password">
+
+      </mat-form-field>
+    </div>
+    <div fxLayout="column wrap" fxLayoutAlign="start stretch" [fxShow]="true">
+      <div fxLayout="row wrap" fxLayoutAlign="start stretch" [fxShow]="true"><button mat-button class="btn-submit">login</button></div>
+      <div fxLayout="row wrap" fxLayoutAlign="start stretch" [fxShow]="true"><button mat-button class="text_button" routerLink="/register">Don&apos;t have an account?</button><bh-text_button></bh-text_button></div>
+    </div>
+  </form>
+</div>
